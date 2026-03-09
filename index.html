@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Megaknight Eliminátor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h1>Megaknight<br><span class="highlight">Eliminátor</span></h1>
+        </div>
+        <p class="instruction">Zadejte soutěžící (každý na nový řádek). Poslední, kdo přežije, vyhrává!</p>
+        <textarea id="participantsInput" placeholder="Hráč 1&#10;Hráč 2&#10;Hráč 3..."></textarea>
+        <button id="startButton">Zahájit souboj</button>
+    </div>
+
+    <div class="arena-container">
+        <div id="arena" class="arena">
+            <div class="arena-guidelines">
+                Zadejte jména a spusťte hru
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration overlay -->
+    <div id="celebration" class="overlay hidden">
+        <div class="glass-panel">
+            <div class="winner-icon">🏆</div>
+            <h2>Přeživší a vítěz:</h2>
+            <h1 id="winnerText">Jméno Vítěze</h1>
+            <p style="margin-bottom: 2rem; color: var(--text-muted); font-size: 1.1rem;">Chcete vítěze ponechat pro
+                další hru, nebo smazat?</p>
+            <div class="action-buttons" style="display: flex; gap: 1rem; justify-content: center;">
+                <button id="keepButton" class="btn-keep"
+                    style="background: rgba(255,255,255,0.1); box-shadow: none;">Ponechat</button>
+                <button id="deleteButton" class="btn-delete">Smazat vítěze</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
